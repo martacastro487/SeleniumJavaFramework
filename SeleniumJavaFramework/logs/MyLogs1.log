@@ -1,0 +1,4 @@
+[INFO ] 2026-02-16 14:02:12.972 [main] Log4jDemo - This is information message
+[ERROR] 2026-02-16 14:02:12.973 [main] Log4jDemo - This is an error message
+[WARN ] 2026-02-16 14:02:12.973 [main] Log4jDemo - This is a warning message
+[FATAL] 2026-02-16 14:02:12.973 [main] Log4jDemo - This is a fatal message

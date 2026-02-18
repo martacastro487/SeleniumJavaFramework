@@ -1,0 +1,16 @@
+2026-02-16 12:17:02 INFO  demo.Log4jDemo - This is information message
+2026-02-16 12:17:02 INFO  demo.Log4jDemo - This is information message
+2026-02-16 12:17:02 ERROR demo.Log4jDemo - This is an error message
+2026-02-16 12:17:02 ERROR demo.Log4jDemo - This is an error message
+2026-02-16 12:17:02 WARN  demo.Log4jDemo - This is a warning message
+2026-02-16 12:17:02 WARN  demo.Log4jDemo - This is a warning message
+2026-02-16 12:17:02 FATAL demo.Log4jDemo - This is a fatal message
+2026-02-16 12:17:02 FATAL demo.Log4jDemo - This is a fatal message
+2026-02-16 12:25:17 INFO  demo.Log4jDemo - This is information message
+2026-02-16 12:25:17 INFO  demo.Log4jDemo - This is information message
+2026-02-16 12:25:17 ERROR demo.Log4jDemo - This is an error message
+2026-02-16 12:25:17 ERROR demo.Log4jDemo - This is an error message
+2026-02-16 12:25:17 WARN  demo.Log4jDemo - This is a warning message
+2026-02-16 12:25:17 WARN  demo.Log4jDemo - This is a warning message
+2026-02-16 12:25:17 FATAL demo.Log4jDemo - This is a fatal message
+2026-02-16 12:25:17 FATAL demo.Log4jDemo - This is a fatal message
